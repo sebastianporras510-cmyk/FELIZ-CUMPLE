@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="mobile.css"
+      media="only screen and (max-width: 768px)"
+    />
+  </head>
+  <body>
+    <!--Confeti Atras-->
+    <canvas id="canvas1"></canvas>
+
+    <div class="contenedor">
+
+     
+      <div class="fotos-flotantes-container">
+          <img src="recursos/4433382c-3007-4d05-bffb-058106db8790.jpg" class="foto-f foto-1" alt="Recuerdo 1">
+          <img src="recursos/5abe6f6a-8fa6-4c96-8e13-f2942b3850f5.jpg" class="foto-f foto-2" alt="Recuerdo 2">
+          <img src="recursos/863a149e-e9f6-42c4-a747-99112f9cd202.jpg" class="foto-f foto-3" alt="Recuerdo 3">
+          <img src="recursos/c8b294f7-8193-4759-8b5e-840ac0854f5f.jpg" class="foto-f foto-4" alt="Recuerdo 4">
+          <img src="recursos/WhatsApp Image 2026-04-19 at 12.03.26 AM.jpeg" class="foto-f foto-5" alt="Recuerdo 5">
+      </div>
+      
+      <!-- PortaRetrato -->
+      <div class="portaretrato-torta-caja">
+        <div class="portaretrato">
+          <div class="marco">
+            <img src="recursos/imagen-proximamente.jpg" alt="Foto" />
+          </div>
+          <div class="soporte-marco"></div>
+        </div>
+
+        <!--Torta De Cumpleaños-->
+        <div class="torta-cumpleaños">
+          <div class="torta">
+            <div class="chocolate"></div>
+          </div>
+          <div class="vela"></div>
+          <div class="llama"></div>
+        </div>
+
+        <!--Caja De Regalo-->
+        <div class="caja-wrapper">
+          <div class="caja">
+            <div class="cinta-de-regalo">
+              <div class="cinta-de-regalo-izquierda"></div>
+              <div class="cinta-de-regalo-derecha"></div>
+              <div class="cinta-de-regalo-centro"></div>
+            </div>
+            <div class="regalos">
+              <div class="regalo-sombra"></div>
+            </div>
+            <div class="regalo"></div>
+            <div class="icono-estrella estrella1"></div>
+            <div class="icono-estrella estrella2"></div>
+            <div class="icono-estrella estrella3"></div>
+            <div class="icono-estrella estrella4"></div>
+            <div class="icono-estrella estrella5"></div>
+          </div>
+        </div>
+
+        <!--Mensaje Feliz Cumpleaños-->
+        <div class="happy-birthday">Happy Birthday</div>
+      </div>
+
+      <!--Mesa-->
+      <div class="soporte"></div>
+    </div>
+
+    <!-- Carta Modal -->
+    <div class="modal-carta" id="modalCarta">
+      <div class="contenido-carta">
+        <div class="carta">
+          <h2>Oa mi chinita</h2>
+          <p style="
+              text-align: center; 
+              font-family: sans-serif; 
+              line-height: 1.6; 
+              padding: 20px; 
+              color: #333;">
+              "Sé que para ti es un día más, pero para mí es el día más especial 
+              porque existes. Quiero decirte que eres valiosa, especial y la persona 
+              que elijo cada día. No importa lo que pase o cómo te sientas, aquí 
+              estoy para cuidarte y caminar contigo. Te quiero muchísimo, gracias 
+              por dejarme ser parte de tu día a día. <br>
+
+              ¡Feliz cumpleaños, hermosa!". 🎂✨
+          </p>
+          <p class="firma">Te quiero mucho mucho,<br />Sebastian</p>
+        </div>
+      </div>
+    </div>
+
+    <!--Confeti Delante-->
+    <canvas id="canvas2"></canvas>
+
+    <!--Todo Oscuro-->
+    <audio id="soplido" src="recursos/soplar1.mp3" preload="auto"></audio>
+    <audio
+      id="cancion"
+      src="recursos/Magic Shop - BTS (Traducida al Español).mp3"
+      preload="auto"
+    ></audio>
+    <div class="overlay"></div>
+
+    <script src="Confeti.js"></script>
+    <script src="Confeti2.js"></script>
+    <script src="Sorpresa.js"></script>
+  </body>
+</html>
+
+
